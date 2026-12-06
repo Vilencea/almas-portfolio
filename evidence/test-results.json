@@ -70,6 +70,11 @@
     "evidence": "en.html#interests"
   },
   {
+    "test": "ru → ja / retain interests section",
+    "result": "PASS",
+    "evidence": "ja.html#interests"
+  },
+  {
     "test": "ru / 320px layout",
     "result": "PASS",
     "evidence": "320"
@@ -193,6 +198,11 @@
     "test": "kk → en / retain interests section",
     "result": "PASS",
     "evidence": "en.html#interests"
+  },
+  {
+    "test": "kk → ja / retain interests section",
+    "result": "PASS",
+    "evidence": "ja.html#interests"
   },
   {
     "test": "kk / 320px layout",
@@ -320,6 +330,11 @@
     "evidence": "en.html#interests"
   },
   {
+    "test": "en → ja / retain interests section",
+    "result": "PASS",
+    "evidence": "ja.html#interests"
+  },
+  {
     "test": "en / 320px layout",
     "result": "PASS",
     "evidence": "320"
@@ -375,6 +390,136 @@
     "evidence": "Keyboard navigation to main"
   },
   {
+    "test": "ja / identity and encoding",
+    "result": "PASS",
+    "evidence": "ja.html"
+  },
+  {
+    "test": "ja / title, description and headings",
+    "result": "PASS",
+    "evidence": "アルマスのポートフォリオ｜アルマトイでの学びとBrand Print"
+  },
+  {
+    "test": "ja / completed course CSCI2105",
+    "result": "PASS",
+    "evidence": "CSCI2105"
+  },
+  {
+    "test": "ja / completed course LAN1176",
+    "result": "PASS",
+    "evidence": "LAN1176"
+  },
+  {
+    "test": "ja / project origin and development",
+    "result": "PASS",
+    "evidence": "First-person case study"
+  },
+  {
+    "test": "ja / future goal",
+    "result": "PASS",
+    "evidence": "Future section"
+  },
+  {
+    "test": "ja / no broken fragment targets",
+    "result": "PASS",
+    "evidence": "All local anchors"
+  },
+  {
+    "test": "ja / no editable or embedded third-party inputs",
+    "result": "PASS",
+    "evidence": "Static pages"
+  },
+  {
+    "test": "ja / education anchor",
+    "result": "PASS",
+    "evidence": "ja.html#education"
+  },
+  {
+    "test": "ja / project anchor",
+    "result": "PASS",
+    "evidence": "ja.html#project"
+  },
+  {
+    "test": "ja / interests anchor",
+    "result": "PASS",
+    "evidence": "ja.html#interests"
+  },
+  {
+    "test": "ja → ru / retain interests section",
+    "result": "PASS",
+    "evidence": "index.html#interests"
+  },
+  {
+    "test": "ja → kk / retain interests section",
+    "result": "PASS",
+    "evidence": "kk.html#interests"
+  },
+  {
+    "test": "ja → en / retain interests section",
+    "result": "PASS",
+    "evidence": "en.html#interests"
+  },
+  {
+    "test": "ja → ja / retain interests section",
+    "result": "PASS",
+    "evidence": "ja.html#interests"
+  },
+  {
+    "test": "ja / 320px layout",
+    "result": "PASS",
+    "evidence": "320"
+  },
+  {
+    "test": "ja / 320px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "ja / 390px layout",
+    "result": "PASS",
+    "evidence": "390"
+  },
+  {
+    "test": "ja / 390px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "ja / 670px layout",
+    "result": "PASS",
+    "evidence": "670"
+  },
+  {
+    "test": "ja / 670px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "ja / 768px layout",
+    "result": "PASS",
+    "evidence": "768"
+  },
+  {
+    "test": "ja / 1024px layout",
+    "result": "PASS",
+    "evidence": "1024"
+  },
+  {
+    "test": "ja / 1440px layout",
+    "result": "PASS",
+    "evidence": "1440"
+  },
+  {
+    "test": "ja / picture, alt and loaded asset",
+    "result": "PASS",
+    "evidence": "Dobsonian illustration"
+  },
+  {
+    "test": "ja / keyboard skip link",
+    "result": "PASS",
+    "evidence": "Keyboard navigation to main"
+  },
+  {
     "test": "No missing resources",
     "result": "PASS",
     "evidence": "[]"
@@ -407,6 +552,6 @@
   {
     "test": "Initial transfer budget",
     "result": "PASS",
-    "evidence": "28868 bytes uncompressed (one page plus all assets)"
+    "evidence": "29001 bytes uncompressed (one page plus all assets)"
   }
 ]

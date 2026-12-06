@@ -5,8 +5,8 @@ from pathlib import Path
 from string import Template
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = {'ru': 'index.html', 'kk': 'kk.html', 'en': 'en.html'}
-LABELS = {'kk': ('ҚАЗ', 'Қазақша'), 'ru': ('РУС', 'Русский'), 'en': ('EN', 'English')}
+FILES = {'ru': 'index.html', 'kk': 'kk.html', 'en': 'en.html', 'ja': 'ja.html'}
+LABELS = {'kk': ('ҚАЗ', 'Қазақша'), 'ru': ('РУС', 'Русский'), 'en': ('EN', 'English'), 'ja': ('日本語', '日本語')}
 SECTIONS = ('education', 'project', 'interests')
 content = json.loads((ROOT / 'src/content.json').read_text(encoding='utf-8'))
 template = Template((ROOT / 'src/page.html').read_text(encoding='utf-8'))

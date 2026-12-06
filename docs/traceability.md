@@ -3,8 +3,8 @@
 | Criterion | Evidence in evidence/test-results.json or action required |
 |---|---|
 | AC-01 | Identity and encoding; title, description and headings; local screenshots. |
-| AC-02 | Education and project anchor tests in all three languages; degree and course codes supplied by the author; prior school is handled separately. |
-| AC-03 | All nine source/target language combinations from the interests section. |
+| AC-02 | Education and project anchor tests in all four languages; degree and course codes supplied by the author; prior school is handled separately. |
+| AC-03 | All sixteen source/target language combinations from the interests section. |
 | AC-04 | Width tests per language at 320, 390, 670, 768, 1024 and 1440 px; local desktop/mobile screenshots. |
 | AC-05 | Keyboard-only skip link test for each language. |
 | AC-06 | Read the telescope and listening stories; independent user observation is still required. |

@@ -17,7 +17,7 @@ class SilentHandler(SimpleHTTPRequestHandler):
 server = ThreadingHTTPServer(('127.0.0.1', 0), partial(SilentHandler, directory=str(SITE)))
 Thread(target=server.serve_forever, daemon=True).start()
 origin = f'http://127.0.0.1:{server.server_port}'
-pages = {'ru': 'index.html', 'kk': 'kk.html', 'en': 'en.html'}
+pages = {'ru': 'index.html', 'kk': 'kk.html', 'en': 'en.html', 'ja': 'ja.html'}
 rows = []
 def check(test, result, detail):
     rows.append({'test': test, 'result': 'PASS' if result else 'FAIL', 'evidence': detail})

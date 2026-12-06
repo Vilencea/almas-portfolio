@@ -46,3 +46,5 @@ Scope: public biography, education, learning, one project, personal interests, f
 
 ## Supervision log
 Requirements approval, design approval, prototype, quality and launch are five separate teacher checkpoints. No meeting or teacher approval has been reported. Enter the actual date, feedback and resulting change after each checkpoint.
+
+After the core portfolio was complete, Almas requested an additional Japanese version. The same template and checks were used for all four languages.

@@ -1,5 +1,5 @@
 @startuml
-[Content in three languages] --> [Static site generator]
+[Content in four languages] --> [Static site generator]
 [HTML template] --> [Static site generator]
 [Static site generator] --> [Localized HTML]
 [Localized HTML] --> [Shared stylesheet]
