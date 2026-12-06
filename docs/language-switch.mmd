@@ -1,0 +1,12 @@
+sequenceDiagram
+    actor Visitor
+    participant Page as Current language page
+    participant Browser
+    participant Host as Static host
+    Visitor->>Page: Follow project link
+    Page->>Browser: Set section fragment
+    Visitor->>Page: Choose another language
+    Page->>Browser: Follow translated URL with fragment
+    Browser->>Host: Request translated page
+    Host-->>Browser: Localized HTML
+    Browser-->>Visitor: Show the same section

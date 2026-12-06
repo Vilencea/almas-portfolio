@@ -1,0 +1,412 @@
+[
+  {
+    "test": "ru / identity and encoding",
+    "result": "PASS",
+    "evidence": "index.html"
+  },
+  {
+    "test": "ru / title, description and headings",
+    "result": "PASS",
+    "evidence": "Алмас — учёба, Brand Print и жизнь в Алматы"
+  },
+  {
+    "test": "ru / completed course CSCI2105",
+    "result": "PASS",
+    "evidence": "CSCI2105"
+  },
+  {
+    "test": "ru / completed course LAN1176",
+    "result": "PASS",
+    "evidence": "LAN1176"
+  },
+  {
+    "test": "ru / project origin and development",
+    "result": "PASS",
+    "evidence": "First-person case study"
+  },
+  {
+    "test": "ru / future goal",
+    "result": "PASS",
+    "evidence": "Future section"
+  },
+  {
+    "test": "ru / no broken fragment targets",
+    "result": "PASS",
+    "evidence": "All local anchors"
+  },
+  {
+    "test": "ru / no editable or embedded third-party inputs",
+    "result": "PASS",
+    "evidence": "Static pages"
+  },
+  {
+    "test": "ru / education anchor",
+    "result": "PASS",
+    "evidence": "index.html#education"
+  },
+  {
+    "test": "ru / project anchor",
+    "result": "PASS",
+    "evidence": "index.html#project"
+  },
+  {
+    "test": "ru / interests anchor",
+    "result": "PASS",
+    "evidence": "index.html#interests"
+  },
+  {
+    "test": "ru → ru / retain interests section",
+    "result": "PASS",
+    "evidence": "index.html#interests"
+  },
+  {
+    "test": "ru → kk / retain interests section",
+    "result": "PASS",
+    "evidence": "kk.html#interests"
+  },
+  {
+    "test": "ru → en / retain interests section",
+    "result": "PASS",
+    "evidence": "en.html#interests"
+  },
+  {
+    "test": "ru / 320px layout",
+    "result": "PASS",
+    "evidence": "320"
+  },
+  {
+    "test": "ru / 320px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "ru / 390px layout",
+    "result": "PASS",
+    "evidence": "390"
+  },
+  {
+    "test": "ru / 390px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "ru / 670px layout",
+    "result": "PASS",
+    "evidence": "670"
+  },
+  {
+    "test": "ru / 670px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "ru / 768px layout",
+    "result": "PASS",
+    "evidence": "768"
+  },
+  {
+    "test": "ru / 1024px layout",
+    "result": "PASS",
+    "evidence": "1024"
+  },
+  {
+    "test": "ru / 1440px layout",
+    "result": "PASS",
+    "evidence": "1440"
+  },
+  {
+    "test": "ru / picture, alt and loaded asset",
+    "result": "PASS",
+    "evidence": "Dobsonian illustration"
+  },
+  {
+    "test": "ru / keyboard skip link",
+    "result": "PASS",
+    "evidence": "Keyboard navigation to main"
+  },
+  {
+    "test": "kk / identity and encoding",
+    "result": "PASS",
+    "evidence": "kk.html"
+  },
+  {
+    "test": "kk / title, description and headings",
+    "result": "PASS",
+    "evidence": "Алмас — оқуым, Brand Print және Алматыдағы өмірім"
+  },
+  {
+    "test": "kk / completed course CSCI2105",
+    "result": "PASS",
+    "evidence": "CSCI2105"
+  },
+  {
+    "test": "kk / completed course LAN1176",
+    "result": "PASS",
+    "evidence": "LAN1176"
+  },
+  {
+    "test": "kk / project origin and development",
+    "result": "PASS",
+    "evidence": "First-person case study"
+  },
+  {
+    "test": "kk / future goal",
+    "result": "PASS",
+    "evidence": "Future section"
+  },
+  {
+    "test": "kk / no broken fragment targets",
+    "result": "PASS",
+    "evidence": "All local anchors"
+  },
+  {
+    "test": "kk / no editable or embedded third-party inputs",
+    "result": "PASS",
+    "evidence": "Static pages"
+  },
+  {
+    "test": "kk / education anchor",
+    "result": "PASS",
+    "evidence": "kk.html#education"
+  },
+  {
+    "test": "kk / project anchor",
+    "result": "PASS",
+    "evidence": "kk.html#project"
+  },
+  {
+    "test": "kk / interests anchor",
+    "result": "PASS",
+    "evidence": "kk.html#interests"
+  },
+  {
+    "test": "kk → ru / retain interests section",
+    "result": "PASS",
+    "evidence": "index.html#interests"
+  },
+  {
+    "test": "kk → kk / retain interests section",
+    "result": "PASS",
+    "evidence": "kk.html#interests"
+  },
+  {
+    "test": "kk → en / retain interests section",
+    "result": "PASS",
+    "evidence": "en.html#interests"
+  },
+  {
+    "test": "kk / 320px layout",
+    "result": "PASS",
+    "evidence": "320"
+  },
+  {
+    "test": "kk / 320px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "kk / 390px layout",
+    "result": "PASS",
+    "evidence": "390"
+  },
+  {
+    "test": "kk / 390px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "kk / 670px layout",
+    "result": "PASS",
+    "evidence": "670"
+  },
+  {
+    "test": "kk / 670px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "kk / 768px layout",
+    "result": "PASS",
+    "evidence": "768"
+  },
+  {
+    "test": "kk / 1024px layout",
+    "result": "PASS",
+    "evidence": "1024"
+  },
+  {
+    "test": "kk / 1440px layout",
+    "result": "PASS",
+    "evidence": "1440"
+  },
+  {
+    "test": "kk / picture, alt and loaded asset",
+    "result": "PASS",
+    "evidence": "Dobsonian illustration"
+  },
+  {
+    "test": "kk / keyboard skip link",
+    "result": "PASS",
+    "evidence": "Keyboard navigation to main"
+  },
+  {
+    "test": "en / identity and encoding",
+    "result": "PASS",
+    "evidence": "en.html"
+  },
+  {
+    "test": "en / title, description and headings",
+    "result": "PASS",
+    "evidence": "Almas — studying, building Brand Print and living in Almaty"
+  },
+  {
+    "test": "en / completed course CSCI2105",
+    "result": "PASS",
+    "evidence": "CSCI2105"
+  },
+  {
+    "test": "en / completed course LAN1176",
+    "result": "PASS",
+    "evidence": "LAN1176"
+  },
+  {
+    "test": "en / project origin and development",
+    "result": "PASS",
+    "evidence": "First-person case study"
+  },
+  {
+    "test": "en / future goal",
+    "result": "PASS",
+    "evidence": "Future section"
+  },
+  {
+    "test": "en / no broken fragment targets",
+    "result": "PASS",
+    "evidence": "All local anchors"
+  },
+  {
+    "test": "en / no editable or embedded third-party inputs",
+    "result": "PASS",
+    "evidence": "Static pages"
+  },
+  {
+    "test": "en / education anchor",
+    "result": "PASS",
+    "evidence": "en.html#education"
+  },
+  {
+    "test": "en / project anchor",
+    "result": "PASS",
+    "evidence": "en.html#project"
+  },
+  {
+    "test": "en / interests anchor",
+    "result": "PASS",
+    "evidence": "en.html#interests"
+  },
+  {
+    "test": "en → ru / retain interests section",
+    "result": "PASS",
+    "evidence": "index.html#interests"
+  },
+  {
+    "test": "en → kk / retain interests section",
+    "result": "PASS",
+    "evidence": "kk.html#interests"
+  },
+  {
+    "test": "en → en / retain interests section",
+    "result": "PASS",
+    "evidence": "en.html#interests"
+  },
+  {
+    "test": "en / 320px layout",
+    "result": "PASS",
+    "evidence": "320"
+  },
+  {
+    "test": "en / 320px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "en / 390px layout",
+    "result": "PASS",
+    "evidence": "390"
+  },
+  {
+    "test": "en / 390px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "en / 670px layout",
+    "result": "PASS",
+    "evidence": "670"
+  },
+  {
+    "test": "en / 670px language target size",
+    "result": "PASS",
+    "evidence": "44px minimum"
+  },
+  {
+    "test": "en / 768px layout",
+    "result": "PASS",
+    "evidence": "768"
+  },
+  {
+    "test": "en / 1024px layout",
+    "result": "PASS",
+    "evidence": "1024"
+  },
+  {
+    "test": "en / 1440px layout",
+    "result": "PASS",
+    "evidence": "1440"
+  },
+  {
+    "test": "en / picture, alt and loaded asset",
+    "result": "PASS",
+    "evidence": "Dobsonian illustration"
+  },
+  {
+    "test": "en / keyboard skip link",
+    "result": "PASS",
+    "evidence": "Keyboard navigation to main"
+  },
+  {
+    "test": "No missing resources",
+    "result": "PASS",
+    "evidence": "[]"
+  },
+  {
+    "test": "No external requests",
+    "result": "PASS",
+    "evidence": "[]"
+  },
+  {
+    "test": "No JavaScript exceptions",
+    "result": "PASS",
+    "evidence": "[]"
+  },
+  {
+    "test": "No site cookies",
+    "result": "PASS",
+    "evidence": "Fresh browser context"
+  },
+  {
+    "test": "JavaScript disabled / content and navigation",
+    "result": "PASS",
+    "evidence": "Ordinary links"
+  },
+  {
+    "test": "Local host returns 404 on unknown suffix",
+    "result": "PASS",
+    "evidence": "404"
+  },
+  {
+    "test": "Initial transfer budget",
+    "result": "PASS",
+    "evidence": "28868 bytes uncompressed (one page plus all assets)"
+  }
+]

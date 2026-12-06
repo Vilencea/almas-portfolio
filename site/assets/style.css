@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light;
+  --paper: #f8f6ee;
+  --ink: #1b302a;
+  --muted: #4b5c51;
+  --line: #c9cbb8;
+  --green: #22483c;
+}
+* {box-sizing: border-box}
+html {scroll-padding-top: 1.25rem}
+body {margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.62 Arial, "DejaVu Sans", sans-serif}
+a {color: inherit; text-decoration-thickness: 1px; text-underline-offset: .25em}
+a:focus-visible, summary:focus-visible {outline: 3px solid #a54c16; outline-offset: 4px}
+.wrap {width: min(1160px, 89%); margin-inline: auto}
+.skip {position: absolute; z-index: 3; top: -6rem; left: 1rem; padding: .55rem 1rem; background: white}
+.skip:focus {top: .25rem}
+.mast {display: flex; align-items: center; gap: 2.5rem; min-height: 84px; border-bottom: 1px solid var(--line)}
+.identity {display: inline-flex; gap: .65rem; align-items: center; text-decoration: none; font-size: 1.1rem}
+.mark {display: grid; place-items: center; height: 2.2rem; width: 2.2rem; border-radius: 50%; background: var(--green); color: var(--paper); font: italic 1.85rem/1 Georgia, serif; padding: 0 .12rem .25rem 0}
+.main-nav, .langs {display: flex; align-items: center; flex-wrap: wrap}
+.main-nav {gap: 1.5rem; margin-left: auto}
+.main-nav a, .langs a {text-decoration: none; font-size: .89rem}
+.main-nav a {padding: .4rem 0}
+.main-nav a:hover, .langs a:hover {text-decoration: underline}
+.langs {gap: .1rem}
+.langs a {display: grid; place-items: center; min-width: 32px; min-height: 32px; font-size: .78rem; font-weight: 700; border-radius: 5px}
+.langs [aria-current] {color: white; background: var(--green)}
+.hero {display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(3.2rem, 7vw, 6.5rem)}
+h1, h2, h3, figcaption strong {font-family: Georgia, "DejaVu Serif", serif; font-weight: 400}
+h1, h2, h3, figure, p, dl, dd {margin: 0}
+h1 {font-size: clamp(3.4rem, 6.4vw, 6.4rem); line-height: 1.03; letter-spacing: -.058em; margin: .65rem 0 1.35rem; text-wrap: balance}
+h2 {font-size: clamp(2.2rem, 4.3vw, 3.75rem); line-height: 1.05; letter-spacing: -.045em; overflow-wrap: break-word}
+h3 {font-size: clamp(1.55rem, 2vw, 1.9rem); line-height: 1.2; margin-bottom: .6rem; letter-spacing: -.028em}
+.place {display: flex; gap: .45rem; align-items: center; color: var(--green); letter-spacing: .05em; font-size: .79rem; font-weight: bold}
+.place span {border: 1px solid currentColor; border-radius: 50%; width: .65rem; height: .65rem; box-shadow: inset 0 0 0 2px var(--paper); background: currentColor}
+.lead {font-size: clamp(1.05rem, 1.45vw, 1.25rem); color: var(--muted); max-width: 52ch}
+.actions {display: flex; gap: .8rem 1.4rem; flex-wrap: wrap; align-items: center; margin-top: 1.8rem; font-size: .91rem; font-weight: 600}
+.primary {display: inline-flex; align-items: center; gap: .8rem; padding: .68rem 1.1rem; background: var(--green); color: white; border-radius: 5px; text-decoration: none}
+.primary:hover {background: #153a30}
+.plate {min-width: 0; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: #efede1}
+.plate img {width: 100%; height: auto; display: block}
+figcaption {display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .2rem .6rem; padding: .75rem 1rem; font-size: .77rem; color: var(--muted)}
+figcaption strong {font-size: 1.09rem; color: var(--ink)}
+.ruled, .project-inner {display: grid; grid-template-columns: 1fr 1.65fr; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(2.4rem, 5vw, 4.8rem)}
+.ruled {border-top: 1px solid var(--line)}
+.body p, .cards p, .footer p {color: var(--muted); max-width: 67ch}
+.opening {font: 400 clamp(1.3rem, 2vw, 1.7rem)/1.48 Georgia, "DejaVu Serif", serif}
+.body h3 {margin-top: 1.7rem}
+.body .opening {color: var(--ink)}
+.body p + p, .project-copy p + p {margin-top: .75rem}
+.project {background: #e6eddf; border-block: 1px solid #c9d2be}
+.project-inner {grid-template-columns: 1.1fr 1fr; align-items: start}
+.project-copy h2 {margin-bottom: 1.3rem}
+.project-copy .opening {font-size: clamp(1.2rem, 1.8vw, 1.6rem)}
+.features > div {border-top: 1px solid #b8c4b1; padding-block: .8rem}
+.features > div:first-child {padding-top: 0; border: none}
+.features dt {font-size: 1rem; font-weight: bold}
+.features dd {color: var(--muted); font-size: .94rem}
+.hobbies {border-top: 0}
+.cards {display: grid; grid-template-columns: 1fr 1fr; gap: 2rem}
+.emblem {display: inline-grid; place-items: center; border: 1px solid #adbaa5; border-radius: 50%; color: #45634d; font: 1.45rem/1 Georgia, serif; width: 2.4rem; height: 2.4rem; margin-bottom: .85rem}
+.footer {border-top: 1px solid var(--line); padding-block: 2rem; display: flex; align-items: start; justify-content: space-between; gap: 1.3rem}
+.footer h2 {font: 600 .94rem/1.4 Arial, sans-serif; letter-spacing: 0; margin-bottom: .25rem}
+.footer p {font-size: .86rem; max-width: 65ch}
+.footer p + h2 {margin-top: 1rem}
+.top {font-size: .85rem; white-space: nowrap}
+@media (max-width: 840px) {
+  .mast {gap: 1.15rem}
+  .main-nav {gap: 1rem}
+  .ruled {grid-template-columns: 1fr 2fr; gap: 1.75rem}
+  .cards {gap: 1.3rem}
+}
+@media (max-width: 670px) {
+  .wrap {width: min(100% - 2rem, 560px)}
+  .mast {padding-block: .8rem .55rem; flex-wrap: wrap; gap: .35rem .75rem}
+  .langs {margin-left: auto}
+  .langs a {min-width: 44px; min-height: 44px}
+  .main-nav {order: 3; flex-basis: 100%; margin: 0; gap: .3rem 1.15rem}
+  .main-nav a {font-size: .85rem}
+  .hero, .ruled, .project-inner {grid-template-columns: minmax(0,1fr); gap: 1.6rem}
+  .hero {padding-block: 2.55rem 2rem}
+  h1 {font-size: clamp(3rem, 12vw, 4.4rem)}
+  .actions {margin-top: 1.25rem}
+  .cards {grid-template-columns: 1fr; gap: 1.6rem}
+  .footer {flex-wrap: wrap}
+}

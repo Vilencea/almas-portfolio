@@ -1,0 +1,194 @@
+{
+  "ru": {
+    "name": "Алмас",
+    "site": "Личное портфолио",
+    "title": "Алмас — учёба, Brand Print и жизнь в Алматы",
+    "description": "Личное портфолио Алмаса: учёба в КБТУ, проект Brand Print CRM, астрономия и японская музыка.",
+    "skip": "К содержанию",
+    "navLabel": "Разделы сайта",
+    "languageLabel": "Язык сайта",
+    "nav": [
+      "Учёба",
+      "Brand Print",
+      "Увлечения"
+    ],
+    "kicker": "Алматы, Казахстан",
+    "greeting": "Привет, я Алмас.",
+    "intro": "Я из Алматы, учусь в КБТУ на информационных системах. Когда у моих братьев вырос бизнес, я взялся за Brand Print, чтобы им было проще вести заказы. После учёбы я могу целый вечер слушать одного исполнителя, а если небо ясное — выношу телескоп.",
+    "projectLink": "Посмотреть мой проект",
+    "more": "Чем я увлекаюсь",
+    "fig": "Мой инструмент для наблюдений",
+    "figDetail": "10-дюймовый телескоп Добсона · иллюстрация",
+    "alt": "Схематический рисунок наклонённой трубы телескопа Добсона на низкой поворотной опоре.",
+    "study": "Учёба",
+    "studyIntro": "Я изучаю информационные системы в Школе информационных технологий и инженерии КБТУ в Алматы.",
+    "learningTitle": "Курсы, которые я прошёл",
+    "learning": "CSCI2105 — Алгоритмы и структуры данных. На курсе я изучал, как организовать данные и выбирать алгоритм для задачи.",
+    "project": "Brand Print CRM",
+    "projectLead": "Идея появилась, когда я увидел, как мои братья ведут заказы. Пока их было мало, хватало заметок и WhatsApp. Когда бизнес вырос, стало сложнее понять, где записаны нужные детали и что уже сделано.",
+    "projectItems": [
+      [
+        "Количество в заказе",
+        "Для картона в форме есть шаг в 50 штук. Если заказ нестандартный, количество можно ввести вручную."
+      ],
+      [
+        "Работа с телефона",
+        "На маленьком экране позиции заказа идут компактным списком. Случайно удалённую позицию можно вернуть, пока заказ ещё редактируется."
+      ],
+      [
+        "Корректировка остатков",
+        "На складе я разделил доступный и зарезервированный товар. Перед подтверждением сотрудник видит, на сколько изменится остаток, а после может найти корректировку в истории движений."
+      ]
+    ],
+    "interests": "После учёбы",
+    "astro": "Наблюдения из Алматы",
+    "astroText": "У меня 10-дюймовый телескоп Добсона. В городе я люблю наблюдать Луну и планеты: у Юпитера интересно разглядывать полосы, а у Сатурна — кольца. В разные вечера вид отличается, даже когда телескоп и окуляр те же.",
+    "music": "Что я слышу в музыке",
+    "musicText": "Я часто слушаю одного исполнителя подолгу. У ZUTOMAYO при повторном прослушивании могу впервые заметить партию баса, которая всё время была на заднем плане. А в лайвах Ado люблю моменты, когда она вдруг смеётся прямо посреди песни.",
+    "next": "Что дальше",
+    "future": "Сейчас я работаю над версией 1.4.0 Brand Print. Выбирая, что добавить дальше, я хочу смотреть, на какие действия у братьев уходит больше всего времени при работе с заказами.",
+    "contact": "На связи",
+    "privacy": "О приватности",
+    "privacyText": "На сайте нет аналитики, форм и файлов cookie. При переходе на внешние сайты действуют их правила. Хостинг может вести технические журналы запросов.",
+    "top": "Наверх",
+    "course2": "LAN1176 — Профессиональный казахский язык (C2). Это курс казахского языка для профессионального общения.",
+    "contribution": [
+      "Мне стало интересно, смогу ли я собрать для них систему. Так появился Brand Print. За первой версией пошли новые: теперь в CRM можно вести заказы, работать с остатками и проверять изменения со смартфона."
+    ],
+    "educationDetails": [
+      "До КБТУ я учился в школе №178."
+    ],
+    "publicContact": {
+      "url": "https://t.me/yosiffo",
+      "label": "Telegram · @yosiffo"
+    }
+  },
+  "kk": {
+    "name": "Алмас",
+    "site": "Жеке портфолио",
+    "title": "Алмас — оқуым, Brand Print және Алматыдағы өмірім",
+    "description": "Алмастың жеке портфолиосы: ҚБТУ-дағы оқу, Brand Print CRM жобасы, астрономия және жапон музыкасы.",
+    "skip": "Мазмұнға өту",
+    "navLabel": "Сайт бөлімдері",
+    "languageLabel": "Сайт тілі",
+    "nav": [
+      "Оқуым",
+      "Brand Print",
+      "Қызығушылықтарым"
+    ],
+    "kicker": "Алматы, Қазақстан",
+    "greeting": "Сәлем, мен Алмаспын.",
+    "intro": "Мен Алматыданмын, ҚБТУ-да ақпараттық жүйелер мамандығы бойынша оқимын. Brand Print жобасының идеясы өз отбасымнан шықты. Бауырларымның кәсібі өскен сайын тапсырыстарды жазбалар мен WhatsApp хаттарынан іздеу қиындай түсті. Ал сабақтан кейін музыка тыңдап, телескоппен аспанды бақылағанды ұнатамын.",
+    "projectLink": "Жобамды көру",
+    "more": "Қызығушылықтарым",
+    "fig": "Аспанды бақылайтын құралым",
+    "figDetail": "10 дюймдік Добсон телескопы · сурет",
+    "alt": "Аласа айналмалы тірекке орнатылған Добсон телескопының көлбеу түтігі бейнеленген.",
+    "study": "Оқуым",
+    "studyIntro": "Алматыдағы Қазақстан-Британ техникалық университетінің Ақпараттық технологиялар және инженерия мектебінде ақпараттық жүйелер мамандығы бойынша оқимын.",
+    "learningTitle": "Аяқтаған пәндерім",
+    "learning": "CSCI2105 — Алгоритмдер және деректер құрылымдары. Бұл пәнде деректерді ұйымдастыруды және есепке сәйкес алгоритм таңдауды үйрендім.",
+    "project": "Brand Print CRM",
+    "projectLead": "Жоба идеясы бауырларымның тапсырыстарды қалай жүргізетінін көргенде туды. Тапсырыс аз кезде жазбалар мен WhatsApp жеткілікті еді. Кәсіп өскен сайын қажетті мәліметтің қайда жазылғанын және қай жұмыстың біткенін анықтау қиындады.",
+    "projectItems": [
+      [
+        "Тапсырыс саны",
+        "Картон қаптаманың санын 50 данадан өзгертуге болады. Ерекше тапсырыс болса, қажетті санды қолмен енгізуге болады."
+      ],
+      [
+        "Телефоннан жұмыс істеу",
+        "Шағын экранда тапсырыс тармақтары ықшам тізіммен беріледі. Тапсырысты өңдеу кезінде қателесіп өшірілген соңғы тармақты қайтаруға болады."
+      ],
+      [
+        "Қойма қалдығын түзету",
+        "Қоймада қолжетімді және тапсырысқа сақталған тауар санын бөлек көрсеттім. Қызметкер растау алдында қалдықтың қаншаға өзгеретінін көреді, ал кейін түзетуді қоймадағы қозғалыс тарихынан таба алады."
+      ]
+    ],
+    "interests": "Сабақтан кейін",
+    "astro": "Алматыдан аспанды бақылау",
+    "astroText": "Менде 10 дюймдік Добсон телескопы бар. Қалада Ай мен ғаламшарларды бақылағанды ұнатамын. Юпитердің жолақтарына, Сатурнның сақиналарына үңілемін. Телескоп пен окуляр сол қалпында болса да, көрініс әр кеште әртүрлі болады.",
+    "music": "Музыкадан не естимін",
+    "musicText": "Бір орындаушының әндерін ұзақ тыңдайтын әдетім бар. ZUTOMAYO әнін қайта қосқанда, бұрын назарымнан тыс қалған бас-гитара әуенін байқаймын. Ал Ado-ның концерттерінде әннің ортасында күліп жіберетін сәттері ұнайды.",
+    "next": "Алдағы жоспарым",
+    "future": "Қазір Brand Print жобасының 1.4.0 нұсқасын әзірлеп жатырмын. Келесі мүмкіндіктерді таңдағанда, бауырларымның тапсырыстармен жұмыс істегенде қай іске көп уақыт жұмсайтынына сүйенгім келеді.",
+    "contact": "Байланыс",
+    "privacy": "Құпиялық туралы",
+    "privacyText": "Сайтта аналитика құралдары, дерек жинайтын нысандар және cookie файлдары қолданылмайды. Сыртқы сайттарға өткенде олардың ережелері қолданылады. Хостинг сұраулардың техникалық журналын жүргізуі мүмкін.",
+    "top": "Жоғарыға",
+    "course2": "LAN1176 — Кәсіби қазақ тілі (C2). Бұл пән кәсіби ортада қазақ тілінде қарым-қатынас жасауға арналған.",
+    "contribution": [
+      "Оларға ыңғайлы жүйе жасап көрсем деген ой келді. Brand Print осылай басталды. Алғашқы нұсқадан кейін жаңалары шықты. Қазір CRM арқылы тапсырыстарды жүргізуге, қойма қалдығын қарауға және өзгерістерді телефоннан тексеруге болады."
+    ],
+    "educationDetails": [
+      "ҚБТУ-ға дейін №178 мектепте оқыдым."
+    ],
+    "publicContact": {
+      "url": "https://t.me/yosiffo",
+      "label": "Telegram · @yosiffo"
+    }
+  },
+  "en": {
+    "name": "Almas",
+    "site": "Personal portfolio",
+    "title": "Almas — studying, building Brand Print and living in Almaty",
+    "description": "Almas’s personal portfolio: studying at KBTU, building Brand Print CRM, observing the sky and listening to Japanese music.",
+    "skip": "Skip to content",
+    "navLabel": "Site sections",
+    "languageLabel": "Site language",
+    "nav": [
+      "Education",
+      "Brand Print",
+      "Interests"
+    ],
+    "kicker": "Almaty, Kazakhstan",
+    "greeting": "Hi, I’m Almas.",
+    "intro": "I’m from Almaty and study Information Systems at KBTU. The idea for Brand Print came from close to home. As my relatives’ business grew, it got harder to keep track of orders across notes and WhatsApp messages. Away from the computer, I like listening to music and taking my telescope outside.",
+    "projectLink": "Explore my project",
+    "more": "What I’m into",
+    "fig": "What I observe with",
+    "figDetail": "10-inch Dobsonian telescope · illustration",
+    "alt": "A drawing of a tilted Dobsonian telescope tube on its low rotating base.",
+    "study": "Education",
+    "studyIntro": "I study Information Systems at the School of Information Technology and Engineering at the Kazakh-British Technical University in Almaty.",
+    "learningTitle": "Courses I’ve completed",
+    "learning": "CSCI2105 — Algorithms and Data Structures. I studied how to organise data and choose an algorithm for a problem.",
+    "project": "Brand Print CRM",
+    "projectLead": "Brand Print started when I saw how my relatives managed print orders. When there were only a few, notes and WhatsApp were enough. As the business grew, it became harder to find the details of an order or see what had already been done.",
+    "projectItems": [
+      [
+        "Order quantities",
+        "Cardboard quantities can be adjusted in steps of 50. For a non-standard order, the manager can type an exact number."
+      ],
+      [
+        "Working on a phone",
+        "On a small screen, order lines become a compact list. If someone removes a line by mistake, they can restore the last one while editing the order."
+      ],
+      [
+        "Stock adjustments",
+        "I made the stockroom screen show available and reserved stock separately. Staff can preview how much the stock count will change before confirming and find the adjustment in the movement history afterward."
+      ]
+    ],
+    "interests": "After class",
+    "astro": "Observing from Almaty",
+    "astroText": "I use a 10-inch Dobsonian. From the city I like observing the Moon and planets, looking for bands on Jupiter and the rings of Saturn. Even with the same telescope and eyepiece, the view changes from one evening to the next.",
+    "music": "What I listen for",
+    "musicText": "I tend to stay with one artist for a while. On a repeat listen to ZUTOMAYO, I might finally notice a bass line that was there all along. With Ado, I love the live moments when she starts laughing in the middle of a song.",
+    "next": "What’s next",
+    "future": "I’m currently working on Brand Print 1.4.0. To decide what to build next, I want to look at which parts of a real order take my relatives the most time.",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "privacyText": "This site uses no analytics, forms or cookies. External sites have their own privacy policies. The hosting provider may keep technical request logs.",
+    "top": "Back to top",
+    "course2": "LAN1176 — Professional Kazakh Language (C2). This course focused on using Kazakh in professional settings.",
+    "contribution": [
+      "I was curious whether I could build something they could use. That became Brand Print. The first version led to more releases. Today the CRM brings orders and stock records together, and changes can be checked on a phone."
+    ],
+    "educationDetails": [
+      "Before KBTU, I attended School No. 178."
+    ],
+    "publicContact": {
+      "url": "https://t.me/yosiffo",
+      "label": "Telegram · @yosiffo"
+    }
+  }
+}

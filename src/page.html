@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$description">
+  <meta name="theme-color" content="#f8f6ee">
+  <title>$title</title>
+  $alternates
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">$skip</a>
+  <header class="mast wrap">
+    <a class="identity" href="#top" aria-label="$name · $site"><span class="mark" aria-hidden="true">a</span><strong>$name</strong></a>
+    <nav class="main-nav" aria-label="$navLabel">$navlinks</nav>
+    <nav class="langs" aria-label="$languageLabel">$languages</nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="hero wrap">
+      <div class="intro">
+        <p class="place"><span aria-hidden="true"></span>$kicker</p>
+        <h1>$greeting</h1>
+        <p class="lead">$intro</p>
+        <div class="actions"><a class="primary" href="#project">$projectLink <span aria-hidden="true">↓</span></a><a class="secondary" href="#interests">$more</a></div>
+      </div>
+      <figure class="plate">
+        <img src="assets/dobsonian.webp" width="960" height="615" alt="$alt">
+        <figcaption><strong>$fig</strong><span>$figDetail</span></figcaption>
+      </figure>
+    </div>
+    <section id="education" class="wrap ruled">
+      <h2>$study</h2>
+      <div class="body"><p class="opening">$studyIntro</p>$educationDetails<h3>$learningTitle</h3><p>$learning</p><p>$course2</p></div>
+    </section>
+    <section id="project" class="project">
+      <div class="wrap project-inner">
+        <div class="project-copy"><h2>$project</h2><p class="opening">$projectLead</p>$contribution</div>
+        <dl class="features">$projectItemsHtml</dl>
+      </div>
+    </section>
+    <section id="interests" class="wrap ruled hobbies">
+      <h2>$interests</h2>
+      <div class="cards">
+        <article><span class="emblem moon" aria-hidden="true">☾</span><h3>$astro</h3><p>$astroText</p></article>
+        <article><span class="emblem music" aria-hidden="true">♫</span><h3>$music</h3><p>$musicText</p></article>
+      </div>
+    </section>
+    $futureSection
+  </main>
+  <footer class="wrap footer" id="contact"><div>$contactBlock<h2>$privacy</h2><p>$privacyText</p></div><a class="top" href="#top">$top ↑</a></footer>
+</body>
+</html>
